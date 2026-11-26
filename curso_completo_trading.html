@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Curso interactivo de trading: mercados, análisis técnico y fundamental, gestión del riesgo, psicología y práctica.">
+<title>Curso Completo de Trading</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#edf3ff;--muted:#a9b8ce;--accent:#55d6be;--gold:#ffd166;--line:#2b3b55;--danger:#ff7b7b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{padding:48px 20px 36px;background:linear-gradient(135deg,#10243b,#173d52 60%,#17483f);border-bottom:1px solid var(--line)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:0 0 14px}h2{font-size:1.75rem;margin:0 0 14px}h3{color:var(--accent);margin:24px 0 8px}p{margin:10px 0}a{color:var(--accent)}.lead{font-size:1.12rem;color:#d6e4f5;max-width:780px}.tag{display:inline-block;border:1px solid #5a8b91;border-radius:30px;padding:4px 12px;color:#bdf8eb;font-size:.82rem;margin-bottom:14px}
+nav{position:sticky;top:0;z-index:5;background:#0c1728ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);overflow:auto}
+nav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px;white-space:nowrap}nav a{text-decoration:none;padding:7px 11px;border-radius:8px;color:var(--muted);font-size:.9rem}nav a:hover{background:var(--panel2);color:white}
+main{padding:30px 0 70px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}.card,section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}.card h3{margin-top:0}.muted{color:var(--muted)}.notice{border-left:4px solid var(--gold);background:#2b281e;padding:14px 16px;border-radius:8px;margin:18px 0}.danger{border-left-color:var(--danger);background:#2b2028}.success{border-left:4px solid var(--accent);background:#142b2d;padding:14px 16px;border-radius:8px}
+ul,ol{padding-left:23px}li{margin:6px 0}.pill{display:inline-block;background:#20354a;border:1px solid var(--line);border-radius:8px;padding:3px 9px;margin:3px;color:#cce8ed;font-size:.85rem}
+table{width:100%;border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}
+label{display:block;margin:12px 0 5px;color:#d5e2f2}input,select{width:100%;padding:11px;border-radius:8px;border:1px solid #425570;background:#0b1626;color:var(--text);font:inherit}button{background:var(--accent);color:#06201d;border:0;border-radius:9px;padding:10px 15px;font-weight:700;cursor:pointer;margin-top:12px}button:hover{filter:brightness(1.08)}.result{margin-top:12px;padding:12px;background:#0b1727;border-radius:8px;border:1px solid var(--line);min-height:45px}
+.quiz-q{padding:14px 0;border-bottom:1px solid var(--line)}.quiz-q label{display:flex;gap:9px;align-items:flex-start}.quiz-q input{width:auto;margin-top:6px}.small{font-size:.9rem}.progress{height:9px;background:#26354b;border-radius:10px;overflow:hidden;margin:10px 0 20px}.progress span{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:600px){.card,section{padding:17px}th,td{padding:8px;font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">FORMACIÓN EDUCATIVA · NIVEL PRINCIPIANTE A INTERMEDIO</span>
+<h1>Curso Completo de Trading</h1>
+<p class="lead">Aprende cómo funcionan los mercados, cómo analizar precios, construir un plan, controlar el riesgo y evaluar tus decisiones. Incluye ejercicios, calculadora de tamaño de posición y examen interactivo.</p>
+<p><span class="pill">12 módulos</span><span class="pill">Ejercicios prácticos</span><span class="pill">Calculadora de riesgo</span><span class="pill">Autoevaluación</span></p>
+</div></header>
+<nav><div class="wrap">
+<a href="#inicio">Inicio</a><a href="#modulo1">Fundamentos</a><a href="#mercados">Mercados</a><a href="#analisis">Análisis</a><a href="#estrategia">Estrategias</a><a href="#riesgo">Riesgo</a><a href="#psicologia">Psicología</a><a href="#calculadora">Calculadora</a><a href="#plan">Plan</a><a href="#examen">Examen</a><a href="#glosario">Glosario</a>
+</div></nav>
+<main class="wrap">
+<section id="inicio">
+<h2>Cómo utilizar este curso</h2>
+<p>Estudia los módulos en orden. No pases a operar con dinero real por haber terminado una lección: primero practica en una cuenta demo, registra tus operaciones y comprueba que puedes seguir tus reglas durante un periodo suficiente.</p>
+<div class="notice"><strong>Advertencia importante:</strong> el trading implica riesgo elevado. Puedes perder parte o todo el capital, especialmente con apalancamiento, futuros, opciones, CFD y criptomonedas. Este material es educativo, no constituye asesoramiento financiero, fiscal ni legal, ni recomienda comprar o vender ningún activo. Nunca operes con dinero destinado a vivienda, alimentación, deudas o emergencias.</div>
+<h3>Objetivos de aprendizaje</h3>
+<ul><li>Comprender cotizaciones, órdenes, liquidez, spread y volatilidad.</li><li>Distinguir análisis técnico, fundamental y cuantitativo.</li><li>Leer tendencias, soportes, resistencias y volumen sin asumir que predicen el futuro.</li><li>Definir entrada, invalidación, stop, objetivo y tamaño de posición antes de operar.</li><li>Medir resultados con métricas y llevar un diario.</li><li>Reconocer sesgos emocionales y señales de sobreoperación.</li></ul>
+</section>
+
+<section id="modulo1"><h2>Módulo 1 · Qué es el trading</h2>
+<p>Trading es la compra y venta de instrumentos financieros con el objetivo de beneficiarse de cambios de precio. A diferencia de la inversión de largo plazo, muchas estrategias de trading mantienen posiciones durante minutos, horas, días o semanas. Ningún horizonte garantiza beneficios.</p>
+<h3>Conceptos esenciales</h3>
+<ul><li><strong>Activo:</strong> instrumento que se negocia, como una acción, par de divisas, contrato de futuros o criptomoneda.</li><li><strong>Precio bid:</strong> mejor precio comprador disponible; <strong>ask:</strong> mejor precio vendedor disponible.</li><li><strong>Spread:</strong> diferencia entre ask y bid; es uno de los costes de operar.</li><li><strong>Liquidez:</strong> facilidad para comprar o vender sin mover demasiado el precio.</li><li><strong>Volatilidad:</strong> intensidad y frecuencia de los cambios de precio.</li><li><strong>Slippage:</strong> diferencia entre el precio esperado y el precio real de ejecución.</li></ul>
+<h3>Estilos según duración</h3>
+<table><tr><th>Estilo</th><th>Duración típica</th><th>Consideración</th></tr><tr><td>Scalping</td><td>Segundos a minutos</td><td>Costes, velocidad y disciplina son críticos.</td></tr><tr><td>Day trading</td><td>Dentro de la sesión</td><td>Evita mantener posiciones durante la noche, según las reglas del plan.</td></tr><tr><td>Swing trading</td><td>Días a semanas</td><td>Exposición a noticias y movimientos fuera de horario.</td></tr><tr><td>Position trading</td><td>Semanas a meses</td><td>Requiere tolerar fluctuaciones y analizar factores amplios.</td></tr></table>
+<div class="success"><strong>Ejercicio:</strong> escribe qué horizonte podrías estudiar sin interferir con tu trabajo, descanso o responsabilidades. La disponibilidad de tiempo no debe confundirse con una ventaja de mercado.</div>
+</section>
+
+<section id="mercados"><h2>Módulo 2 · Mercados e instrumentos</h2>
+<div class="grid">
+<div class="card"><h3>Acciones</h3><p>Representan participaciones en empresas. Su precio puede reaccionar a resultados, expectativas, tipos de interés y condiciones del mercado.</p></div>
+<div class="card"><h3>Forex</h3><p>Mercado de divisas que cotiza pares, por ejemplo EUR/USD. Puede operar con apalancamiento y presentar riesgos importantes.</p></div>
+<div class="card"><h3>Índices</h3><p>Medidas del comportamiento de una cesta de activos. No todos los productos que replican índices tienen la misma estructura o riesgo.</p></div>
+<div class="card"><h3>Futuros y opciones</h3><p>Derivados con reglas, vencimientos y riesgos específicos. Las opciones pueden perder todo su valor; los futuros pueden generar pérdidas superiores al depósito inicial.</p></div>
+<div class="card"><h3>Criptoactivos</h3><p>Activos digitales con volatilidad, riesgo de custodia, regulación cambiante y posible falta de liquidez.</p></div>
+<div class="card"><h3>ETF</h3><p>Fondos cotizados que pueden seguir índices, sectores, bonos o estrategias. Revisa costes, composición y riesgos del producto.</p></div>
+</div>
+<h3>Tipos de órdenes</h3>
+<ul><li><strong>Market:</strong> busca ejecución inmediata al mejor precio disponible; el precio final no está garantizado.</li><li><strong>Limit:</strong> establece el precio máximo de compra o mínimo de venta; puede no ejecutarse.</li><li><strong>Stop:</strong> al alcanzar un nivel activa una orden; el precio de ejecución puede diferir en mercados rápidos.</li><li><strong>Stop-limit:</strong> activa una orden limitada; controla el precio, pero puede dejar la posición sin cerrar.</li></ul>
+<p class="muted small">Antes de usar un instrumento, estudia sus horarios, comisiones, margen, vencimientos, reglas de liquidación y protección aplicable en tu jurisdicción.</p>
+</section>
+
+<section id="analisis"><h2>Módulo 3 · Análisis técnico</h2>
+<p>El análisis técnico estudia datos de mercado —principalmente precio y volumen— para formular escenarios. Los patrones no son certezas y pueden fallar.</p>
+<h3>Velas japonesas</h3>
+<p>Cada vela resume apertura, máximo, mínimo y cierre durante un intervalo. El cuerpo representa la distancia entre apertura y cierre; las mechas muestran extremos alcanzados. Una vela aislada no constituye una señal suficiente.</p>
+<h3>Tendencia y estructura</h3>
+<ul><li><strong>Tendencia alcista:</strong> sucesión de máximos y mínimos crecientes.</li><li><strong>Tendencia bajista:</strong> máximos y mínimos decrecientes.</li><li><strong>Rango:</strong> precio oscilando entre zonas relativamente horizontales.</li><li><strong>Ruptura:</strong> movimiento más allá de una zona; puede ser falsa y regresar al rango.</li></ul>
+<h3>Soporte y resistencia</h3>
+<p>Son zonas donde históricamente apareció interés comprador o vendedor. Es preferible tratarlas como áreas, no como líneas exactas. Su relevancia depende del marco temporal, volumen, contexto y reacción posterior.</p>
+<h3>Indicadores frecuentes</h3>
+<table><tr><th>Indicador</th><th>Uso habitual</th><th>Limitación</th></tr><tr><td>Media móvil</td><td>Suavizar precio y observar dirección.</td><td>Reacciona con retraso.</td></tr><tr><td>RSI</td><td>Medir impulso relativo.</td><td>Sobrecompra/sobreventa no implican giro inmediato.</td></tr><tr><td>MACD</td><td>Comparar medias y momentum.</td><td>Puede generar señales tardías o falsas.</td></tr><tr><td>ATR</td><td>Estimar rango/volatilidad.</td><td>No indica dirección.</td></tr><tr><td>Volumen</td><td>Evaluar actividad negociada.</td><td>La calidad y cobertura dependen del mercado y proveedor.</td></tr></table>
+<div class="notice">Evita llenar el gráfico de indicadores. Cada herramienta debe responder una pregunta concreta y aportar información distinta; más indicadores no significan más precisión.</div>
+</section>
+
+<section id="fundamental"><h2>Módulo 4 · Análisis fundamental y contexto</h2>
+<p>El análisis fundamental evalúa factores económicos, financieros y propios del activo. Para acciones pueden incluir ingresos, márgenes, deuda, flujo de caja, valoración, competencia y calidad de la dirección. Para divisas, inflación, empleo, crecimiento, bancos centrales y balanza comercial pueden ser relevantes.</p>
+<h3>Calendario económico y noticias</h3>
+<ul><li>Identifica publicaciones y decisiones que puedan elevar la volatilidad.</li><li>Compara el dato publicado con expectativas y datos anteriores, sin asumir una reacción automática.</li><li>Ten en cuenta que el mercado puede anticipar una noticia y moverse en sentido contrario a la interpretación más obvia.</li><li>Evita operar eventos que no comprendes; los spreads y el slippage pueden ampliarse.</li></ul>
+<h3>Preguntas antes de una operación</h3>
+<ol><li>¿Qué factor podría mover este activo?</li><li>¿Qué información ya puede estar reflejada en el precio?</li><li>¿Hay resultados, decisiones o vencimientos próximos?</li><li>¿Qué escenario invalidaría mi hipótesis?</li></ol>
+</section>
+
+<section id="estrategia"><h2>Módulo 5 · Diseñar una estrategia</h2>
+<p>Una estrategia es un conjunto de reglas verificables. Debe describir cuándo operar, cuándo no operar y cómo medir resultados. No basta con decir “comprar cuando parece que va a subir”.</p>
+<h3>Plantilla de estrategia</h3>
+<ol><li><strong>Mercado e instrumento:</strong> define exactamente qué activo y producto estudiarás.</li><li><strong>Marco temporal:</strong> elige intervalos para contexto y ejecución.</li><li><strong>Condición de mercado:</strong> tendencia, rango o volatilidad específica.</li><li><strong>Configuración:</strong> patrón o condición objetiva que debe aparecer.</li><li><strong>Entrada:</strong> regla concreta de activación.</li><li><strong>Invalidación:</strong> nivel o condición que demuestra que la idea dejó de ser válida.</li><li><strong>Salida:</strong> stop, objetivo, salida por tiempo o regla de seguimiento.</li><li><strong>Filtros:</strong> horarios, noticias, liquidez y límites de riesgo.</li></ol>
+<h3>Ejemplo educativo: retroceso en tendencia</h3>
+<p>Hipótesis: durante una tendencia definida, el precio retrocede hacia una zona observada y muestra una señal de continuación. La operación solo se considera si el punto de invalidación y el riesgo se pueden definir antes de entrar. Este ejemplo no es una recomendación ni demuestra una ventaja estadística.</p>
+<h3>Backtesting y prueba</h3>
+<ul><li>Escribe las reglas antes de revisar resultados para reducir el sesgo retrospectivo.</li><li>Incluye comisiones, spread, slippage y financiación cuando corresponda.</li><li>Usa datos suficientes y revisa distintos entornos de mercado.</li><li>Separa datos de desarrollo y datos fuera de muestra.</li><li>Evita optimizar tantos parámetros que la estrategia solo funcione en el pasado.</li><li>Después realiza forward testing en demo, registrando cada señal válida.</li></ul>
+</section>
+
+<section id="riesgo"><h2>Módulo 6 · Gestión del riesgo y capital</h2>
+<p>La gestión del riesgo no elimina pérdidas; ayuda a limitar su impacto. El tamaño de la posición debe derivarse del punto de invalidación y de una cantidad de pérdida máxima previamente aceptada.</p>
+<h3>Conceptos y fórmulas</h3>
+<ul><li><strong>Riesgo monetario:</strong> capital de la cuenta × porcentaje de riesgo.</li><li><strong>Riesgo por unidad:</strong> diferencia entre entrada y stop, ajustada por el valor monetario del movimiento y el tamaño del contrato.</li><li><strong>Tamaño aproximado:</strong> riesgo monetario ÷ riesgo monetario por unidad.</li><li><strong>Relación riesgo/beneficio:</strong> beneficio potencial estimado ÷ pérdida potencial estimada.</li></ul>
+<p>Una relación 2:1 significa que el objetivo estimado es el doble de la pérdida estimada. No significa que la operación tenga más probabilidad de ganar. Los huecos de precio, ejecución y costes pueden hacer que la pérdida real supere el riesgo planificado.</p>
+<h3>Reglas de protección</h3>
+<ul><li>Define un límite de pérdida por operación y un límite diario/semanal.</li><li>No aumentes el tamaño para recuperar una pérdida.</li><li>No muevas el stop más lejos solo para evitar reconocer un error.</li><li>Evita concentrar posiciones correlacionadas como si fueran riesgos independientes.</li><li>Comprende el apalancamiento y los requisitos de margen antes de usarlo.</li><li>Mantén un fondo de emergencia separado del capital de trading.</li></ul>
+<div class="notice danger"><strong>Atención:</strong> un stop no garantiza el precio de salida. En mercados discontinuos o ilíquidos puede ejecutarse a un precio mucho peor. En derivados apalancados, las pérdidas pueden ser rápidas y significativas.</div>
+</section>
+
+<section id="psicologia"><h2>Módulo 7 · Psicología del trading</h2>
+<p>El resultado de una operación no determina por sí solo si la decisión fue buena. Una operación ganadora puede haber violado las reglas; una perdedora puede haber sido ejecutada correctamente.</p>
+<h3>Sesgos frecuentes</h3>
+<ul><li><strong>FOMO:</strong> entrar por miedo a perderse un movimiento.</li><li><strong>Venganza:</strong> operar impulsivamente para recuperar pérdidas.</li><li><strong>Exceso de confianza:</strong> aumentar riesgo después de una racha ganadora.</li><li><strong>Sesgo de confirmación:</strong> buscar solo información que apoya la posición.</li><li><strong>Aversión a realizar pérdidas:</strong> mantener una posición sin fundamento para no cerrar en negativo.</li></ul>
+<h3>Rutina disciplinada</h3>
+<ol><li>Antes de la sesión: revisa calendario, límites y condiciones del mercado.</li><li>Antes de entrar: completa el plan y calcula el tamaño.</li><li>Durante: no cambies reglas por impulsos.</li><li>Después: guarda captura, motivo, ejecución y estado emocional.</li><li>Al cierre: evalúa el proceso, no solo el dinero ganado o perdido.</li></ol>
+</section>
+
+<section id="operativa"><h2>Módulo 8 · Costes, ejecución y seguridad</h2>
+<ul><li>Compara comisiones, spread, tarifas de datos, financiación y conversión de divisas.</li><li>Lee las reglas de ejecución, custodia, retiros y protección al cliente del intermediario.</li><li>Verifica que la entidad esté autorizada por el regulador correspondiente a tu país.</li><li>Desconfía de promesas de rentabilidad garantizada, grupos de señales, presión para depositar y gestores que solicitan contraseñas.</li><li>Activa autenticación multifactor y usa contraseñas únicas.</li><li>No compartas códigos de acceso ni permitas que desconocidos controlen tu dispositivo.</li></ul>
+<p>En Estados Unidos, investiga la entidad y el producto en los registros y recursos oficiales de los reguladores pertinentes, como SEC, FINRA, CFTC o NFA, según corresponda. La regulación aplicable depende del instrumento y del intermediario.</p>
+</section>
+
+<section id="metricas"><h2>Módulo 9 · Medir el desempeño</h2>
+<p>Evalúa una muestra de operaciones suficientemente amplia y representativa. Las métricas no garantizan que el rendimiento futuro repita el pasado.</p>
+<table><tr><th>Métrica</th><th>Qué mide</th></tr><tr><td>Win rate</td><td>Porcentaje de operaciones ganadoras.</td></tr><tr><td>Ganancia media</td><td>Beneficio promedio de operaciones ganadoras.</td></tr><tr><td>Pérdida media</td><td>Pérdida promedio de operaciones perdedoras.</td></tr><tr><td>Expectativa</td><td>Resultado promedio estimado por operación, incluyendo costes.</td></tr><tr><td>Drawdown máximo</td><td>Mayor caída desde un máximo de capital hasta un mínimo posterior.</td></tr><tr><td>Profit factor</td><td>Beneficio bruto dividido por pérdida bruta.</td></tr></table>
+<p><strong>Expectativa simplificada:</strong> (probabilidad de ganar × ganancia media) − (probabilidad de perder × pérdida media). Incluye costes para que la estimación sea realista. Una expectativa histórica positiva no garantiza resultados futuros.</p>
+</section>
+
+<section id="calculadora"><h2>Módulo 10 · Calculadora educativa de tamaño de posición</h2>
+<p>Esta calculadora ofrece una estimación básica para instrumentos donde la pérdida por unidad puede expresarse directamente en la moneda de la cuenta. No contempla automáticamente valor del tick, tamaño de contrato, conversión de divisas, comisiones, spread, slippage, margen ni gaps. Verifica la fórmula específica del instrumento con tu intermediario.</p>
+<div class="grid">
+<div><label for="capital">Capital de la cuenta</label><input id="capital" type="number" min="0" step="any" value="10000"></div>
+<div><label for="riesgo">Riesgo por operación (%)</label><input id="riesgo" type="number" min="0" max="100" step="any" value="1"></div>
+<div><label for="entrada">Precio de entrada</label><input id="entrada" type="number" step="any" value="100"></div>
+<div><label for="stop">Precio del stop</label><input id="stop" type="number" step="any" value="98"></div>
+<div><label for="valor">Valor monetario por unidad de movimiento</label><input id="valor" type="number" min="0" step="any" value="1"></div>
+</div>
+<button onclick="calcular()">Calcular estimación</button>
+<div class="result" id="resultado" aria-live="polite">Introduce tus datos y pulsa calcular.</div>
+<p class="small muted">Ejemplo ilustrativo: capital 10.000, riesgo 1% = 100 unidades monetarias. Si la distancia al stop es 2 y el valor por unidad de movimiento es 1, el tamaño matemático sería 50 unidades antes de costes y ajustes.</p>
+</section>
+
+<section id="plan"><h2>Módulo 11 · Plan de aprendizaje de 30 días</h2>
+<table><tr><th>Periodo</th><th>Trabajo</th><th>Resultado esperado</th></tr><tr><td>Días 1–5</td><td>Aprende vocabulario, tipos de mercado, órdenes y costes.</td><td>Explicar cómo se ejecuta una operación.</td></tr><tr><td>Días 6–10</td><td>Estudia velas, estructura, tendencia, rango y volumen.</td><td>Marcar escenarios sin operar.</td></tr><tr><td>Días 11–15</td><td>Escribe una estrategia con reglas y condiciones de no operar.</td><td>Plan verificable.</td></tr><tr><td>Días 16–22</td><td>Backtesting manual o con herramientas fiables; incluye costes.</td><td>Registro de señales y métricas.</td></tr><tr><td>Días 23–30</td><td>Forward testing en demo y revisión del diario.</td><td>Evaluación de disciplina y errores.</td></tr></table>
+<h3>Plantilla de diario</h3>
+<ul><li>Fecha, instrumento, sesión y marco temporal.</li><li>Contexto y configuración que activó la operación.</li><li>Entrada, stop, objetivo y tamaño calculado.</li><li>Riesgo previsto, costes y resultado real.</li><li>Captura antes y después de la operación.</li><li>¿Seguí las reglas? ¿Qué aprendí? ¿Qué cambiaría sin alterar retrospectivamente el sistema?</li></ul>
+<div class="success">Criterio prudente para avanzar: demostrar consistencia en simulación, comprender los riesgos del instrumento y poder aceptar una pérdida sin afectar tus finanzas personales. Incluso entonces, no existe garantía de éxito.</div>
+</section>
+
+<section id="examen"><h2>Módulo 12 · Examen de conocimientos</h2>
+<p>Selecciona una respuesta por pregunta y pulsa “Corregir examen”.</p>
+<div class="progress"><span id="barra"></span></div>
+<form id="quiz">
+<div class="quiz-q"><strong>1. ¿Qué representa el spread?</strong><label><input type="radio" name="q1" value="a"> La diferencia entre bid y ask.</label><label><input type="radio" name="q1" value="b"> El beneficio garantizado.</label><label><input type="radio" name="q1" value="c"> El capital total de la cuenta.</label></div>
+<div class="quiz-q"><strong>2. ¿Qué hace una orden limitada?</strong><label><input type="radio" name="q2" value="a"> Garantiza ejecución inmediata.</label><label><input type="radio" name="q2" value="b"> Define un precio límite, pero puede no ejecutarse.</label><label><input type="radio" name="q2" value="c"> Elimina todo riesgo.</label></div>
+<div class="quiz-q"><strong>3. ¿Qué es el slippage?</strong><label><input type="radio" name="q3" value="a"> Una comisión anual fija.</label><label><input type="radio" name="q3" value="b"> Un indicador de tendencia.</label><label><input type="radio" name="q3" value="c"> Diferencia entre precio esperado y precio ejecutado.</label></div>
+<div class="quiz-q"><strong>4. ¿Qué debe definirse antes de entrar?</strong><label><input type="radio" name="q4" value="a"> Entrada, invalidación, tamaño y riesgo.</label><label><input type="radio" name="q4" value="b"> Solo cuánto se espera ganar.</label><label><input type="radio" name="q4" value="c"> Cómo recuperar una pérdida anterior.</label></div>
+<div class="quiz-q"><strong>5. ¿Una relación riesgo/beneficio 2:1 garantiza una operación ganadora?</strong><label><input type="radio" name="q5" value="a"> Sí, siempre.</label><label><input type="radio" name="q5" value="b"> No; compara magnitudes potenciales, no probabilidades.</label><label><input type="radio" name="q5" value="c"> Solo en forex.</label></div>
+<div class="quiz-q"><strong>6. ¿Qué es el drawdown?</strong><label><input type="radio" name="q6" value="a"> La comisión del intermediario.</label><label><input type="radio" name="q6" value="b"> La diferencia entre dos divisas.</label><label><input type="radio" name="q6" value="c"> La caída desde un máximo de capital hasta un mínimo posterior.</label></div>
+<div class="quiz-q"><strong>7. ¿Qué es FOMO?</strong><label><input type="radio" name="q7" value="a"> Entrar por miedo a perderse un movimiento.</label><label><input type="radio" name="q7" value="b"> Una orden de stop.</label><label><input type="radio" name="q7" value="c"> Una clase de activo.</label></div>
+<div class="quiz-q"><strong>8. ¿Qué debe incluir un backtest realista?</strong><label><input type="radio" name="q8" value="a"> Solo las operaciones ganadoras.</label><label><input type="radio" name="q8" value="b"> Costes, reglas definidas y pruebas fuera de muestra.</label><label><input type="radio" name="q8" value="c"> Ajustar reglas después de cada pérdida hasta que desaparezca.</label></div>
+<div class="quiz-q"><strong>9. ¿Un stop garantiza el precio exacto de salida?</strong><label><input type="radio" name="q9" value="a"> Sí, en todos los mercados.</label><label><input type="radio" name="q9" value="b"> Solo en noticias.</label><label><input type="radio" name="q9" value="c"> No; puede haber gaps y slippage.</label></div>
+<div class="quiz-q"><strong>10. ¿Cuál es el propósito del diario?</strong><label><input type="radio" name="q10" value="a"> Registrar decisiones, ejecución, riesgos y resultados.</label><label><input type="radio" name="q10" value="b"> Predecir con certeza el próximo precio.</label><label><input type="radio" name="q10" value="c"> Evitar toda operación perdedora.</label></div>
+</form>
+<button onclick="corregir()">Corregir examen</button><button type="button" onclick="document.getElementById('quiz').reset();document.getElementById('nota').textContent='';document.getElementById('barra').style.width='0'">Reiniciar</button>
+<div class="result" id="nota" aria-live="polite"></div>
+</section>
+
+<section id="glosario"><h2>Glosario básico</h2>
+<table><tr><th>Término</th><th>Definición</th></tr>
+<tr><td>Apalancamiento</td><td>Exposición mayor que el capital aportado; amplifica ganancias y pérdidas.</td></tr>
+<tr><td>Bid / Ask</td><td>Mejor precio comprador / vendedor disponible.</td></tr>
+<tr><td>Breakout</td><td>Ruptura de una zona o nivel observado.</td></tr>
+<tr><td>Drawdown</td><td>Caída del capital desde un máximo previo.</td></tr>
+<tr><td>Equity</td><td>Valor de la cuenta incluyendo posiciones abiertas según su valoración.</td></tr>
+<tr><td>Liquidez</td><td>Facilidad para ejecutar operaciones con poco impacto en el precio.</td></tr>
+<tr><td>Margen</td><td>Garantía requerida para mantener ciertas posiciones apalancadas.</td></tr>
+<tr><td>Momentum</td><td>Fuerza o ritmo del movimiento del precio.</td></tr>
+<tr><td>Stop loss</td><td>Instrucción destinada a limitar una pérdida; no garantiza precio.</td></tr>
+<tr><td>Take profit</td><td>Instrucción para cerrar una posición al alcanzar una condición de beneficio.</td></tr>
+<tr><td>Volumen</td><td>Cantidad negociada durante un periodo, según los datos disponibles.</td></tr></table>
+</section>
+<section><h2>Fuentes para continuar estudiando</h2>
+<ul>
+<li><a href="https://www.investor.gov/" target="_blank" rel="noopener">Investor.gov (SEC)</a>: educación para inversores y alertas sobre fraudes.</li>
+<li><a href="https://www.finra.org/investors" target="_blank" rel="noopener">FINRA – Investors</a>: conceptos, riesgos y herramientas de investigación.</li>
+<li><a href="https://www.cftc.gov/LearnAndProtect" target="_blank" rel="noopener">CFTC – Learn & Protect</a>: educación sobre derivados y mercados de materias primas.</li>
+<li><a href="https://www.nfa.futures.org/" target="_blank" rel="noopener">NFA</a>: información sobre el sector de futuros y verificación de entidades.</li>
+</ul>
+<p class="small muted">Consulta siempre información oficial y actualizada. Las normas, productos disponibles y protecciones varían por país y tipo de cuenta.</p>
+</section>
+</main>
+<footer><div class="wrap">Curso educativo de trading · Material introductorio. No es asesoramiento financiero ni una promesa de rentabilidad. Las decisiones y sus consecuencias son responsabilidad de quien opera.</div></footer>
+<script>
+function calcular(){
+ const c=Number(document.getElementById('capital').value), r=Number(document.getElementById('riesgo').value),
+ e=Number(document.getElementById('entrada').value), s=Number(document.getElementById('stop').value),
+ v=Number(document.getElementById('valor').value), out=document.getElementById('resultado');
+ if(!(c>0)||!(r>0&&r<=100)||!Number.isFinite(e)||!Number.isFinite(s)||!(v>0)||e===s){
+  out.textContent='Revisa los datos: capital y valor deben ser positivos, riesgo entre 0 y 100%, y entrada distinta del stop.';return;
+ }
+ const presupuesto=c*r/100, distancia=Math.abs(e-s), riesgoUnidad=distancia*v, unidades=presupuesto/riesgoUnidad;
+ out.innerHTML='<strong>Riesgo monetario planificado:</strong> '+presupuesto.toFixed(2)+'<br><strong>Distancia al stop:</strong> '+distancia.toFixed(6)+'<br><strong>Riesgo por unidad:</strong> '+riesgoUnidad.toFixed(6)+'<br><strong>Tamaño matemático estimado:</strong> '+unidades.toFixed(4)+' unidades.<br><span class="muted small">Estimación simplificada; reduce el tamaño para contemplar costes y riesgos de ejecución. Confirma el valor real del contrato.</span>';
+}
+function corregir(){
+ const respuestas={q1:'a',q2:'b',q3:'c',q4:'a',q5:'b',q6:'c',q7:'a',q8:'b',q9:'c',q10:'a'};
+ let correctas=0,respondidas=0;
+ for(const [q,a] of Object.entries(respuestas)){const sel=document.querySelector('input[name="'+q+'"]:checked');if(sel){respondidas++;if(sel.value===a)correctas++;}}
+ const nota=document.getElementById('nota'), pct=Math.round(correctas/10*100);
+ document.getElementById('barra').style.width=pct+'%';
+ nota.textContent='Resultado: '+correctas+'/10 ('+pct+'%). Respondidas: '+respondidas+'/10. '+(respondidas<10?'Completa las preguntas restantes. ': '')+(pct>=80?'Buen dominio de los conceptos básicos. Sigue practicando con prudencia.': 'Repasa los módulos y vuelve a intentarlo. La evaluación no certifica capacidad para operar con dinero real.');
+}
+</script>
+</body></html>
